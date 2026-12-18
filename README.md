@@ -13,6 +13,13 @@ En éternelle reconnaissance à François Jullien pour ses Figures de l'Immanenc
 * 03a de ䷞ 鹹 Xián à ䷧ 解 Xiè → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=3a) · [texte (markdown)](./français/markdown/3a.md) · [ancienne version web](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/français/html-simple/03a.html)
 * 03b de ䷨ 損 Sǔn à ䷯ 井 Jǐng → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=3b) · [texte (markdown)](./français/markdown/3b.md) · [ancienne version web](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/français/html-simple/03b.html)
 * 04a de ䷰ 革 Gé à ䷷ 旅 Lǚ → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=4a) · [texte (markdown)](./français/markdown/4a.md) · [ancienne version web](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/français/html-simple/04a.html)
+* 04b de ䷸ 巽 Xùn à ䷿ 未濟 Wèijì → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=4b) · [texte (markdown)](./français/markdown/4b.md)
+* 05a Grand Commentaire (繫辭 Xìcí), section supérieure, ch. 1 à 7 → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=5a) · [texte (markdown)](./français/markdown/5a.md)
+* 05b Grand Commentaire, section supérieure, ch. 8 à 12 → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=5b) · [texte (markdown)](./français/markdown/5b.md)
+* 06a Grand Commentaire, section inférieure → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=6a) · [texte (markdown)](./français/markdown/6a.md)
+* 06b 說卦 Shuōguà, 序卦 Xùguà, 雜卦 Záguà → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=6b) · [texte (markdown)](./français/markdown/6b.md)
+
+04b à 06b : autre méthode, traduits par Claude (Anthropic) en courts morceaux (décembre 2026) ; caractères absents de la source restitués entre 〔 〕 (voir `encours/`).
 
 
 # Police "hexagrammes.ttf"

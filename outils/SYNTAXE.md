@@ -47,6 +47,8 @@ fr: … avec la sincérité {zh:孚 | py:fú}, … du Paix {zh:泰 | py:Tài} �
 
 Titres `#` (une étiquette d'origine qui contenait du chinois devient un intertitre `####`), séparateurs `---`, gras et italique du Markdown sont conservés. Une ligne `<!-- … -->` signale un passage laissé de côté.
 
+Dans une ligne `zh:`, un caractère absent de la source et restitué est mis entre crochets d'édition : `天地〔絪〕縕`. Un manque non restitué s'écrit `〔□〕`. La traduction le signale par une note entre parenthèses.
+
 ## 4. Variantes (doublons)
 
 Quand un passage existe en deux versions (reprise après un blocage du modérateur d'une IA), la seconde est encadrée ainsi et s'affiche repliée dans un accordéon :

@@ -214,12 +214,14 @@ body.mono .t-sy, body.mono .t-zh, body.mono .t-py, body.mono .t-fr { color: inhe
 
 <script>
 const MD_DIR = 'français/markdown/';      // Markdown homogène (voir outils/SYNTAXE.md)
-const CHAPTERS = ['00', '1a', '1b', '2a', '2b', '3a', '3b', '4a'];
+const CHAPTERS = ['00', '1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b', '5a', '5b', '6a', '6b'];
 const DEFAULT_CHAPTER = '1a';             // comme l'ancienne liseuse
 const TITLES = {
   '00': 'Principes méthodologiques', '1a': '䷀ Qián – ䷁ Kūn', '1b': '䷂ Zhūn → ䷋ Pǐ',
   '2a': '䷌ Tóng rén → ䷓ Guān', '2b': '䷔ Shìkè → ䷝ Lí', '3a': '䷞ Xián → ䷧ Xiè',
-  '3b': '䷨ Sǔn → ䷯ Jǐng', '4a': '䷰ Gé → ䷷ Lǚ'
+  '3b': '䷨ Sǔn → ䷯ Jǐng', '4a': '䷰ Gé → ䷷ Lǚ', '4b': '䷸ Xùn → ䷿ Wèijì',
+  '5a': 'Xìcí, section supérieure (ch. 1 à 7)', '5b': 'Xìcí, section supérieure (ch. 8 à 12)',
+  '6a': 'Xìcí, section inférieure', '6b': 'Shuōguà, Xùguà, Záguà'
 };
 const DEFAULTS = { 'l-zh': true, 'l-py': true, 'l-fr': true, 'only-jing': false,
                    sy: true, zh: true, py: true, fr: true, mono: false,
