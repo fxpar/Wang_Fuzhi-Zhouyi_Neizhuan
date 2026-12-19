@@ -59,6 +59,13 @@ Quand un passage existe en deux versions (reprise après un blocage du modérate
 +++
 ```
 
+## 4 bis. Ancres et liens
+
+- Un bloc peut porter un identifiant stable : `::: jing #zy-1-4`. Un titre aussi, à la fin de la ligne : `## {{sy:䷀ | zh:乾 | py:Qián}} « Le Ciel » {#zy-1}`. L'adresse `liseuse.html?ch=zy1#zy-1-4` ouvre le passage et l'encadre.
+- Sans identifiant, un bloc reçoit dans la liseuse l'ancre `b` + son rang dans le fichier (`#b26`) : elle change si l'on ajoute ou retire des blocs avant lui.
+- Lien dans une ligne `fr:` : `[texte](liseuse.html?ch=1a#b26)` (liens relatifs ou web seulement).
+- Renvois automatiques : la liseuse relie chaque bloc `jing` du *Neizhuan* au passage du *Zhouyi* (`zhouyi/markdown/`) qui porte le même chinois, et inversement (boutons « 周易 ↗ » et « 內傳 ↗ »). La correspondance se fait sur les caractères, aux graphies près (無/无, 為/爲…) ; la table `ZHOUYI` de `liseuse.html` dit quels chapitres du *Neizhuan* commentent chaque fichier du *Zhouyi*.
+
 ## 5. Outils (dossier `outils/`)
 
 - `sh outils/tout_convertir.sh` : régénère `français/markdown/` à partir de `_archives/markdown-v1/` et contrôle chaque chapitre. C'est là que sont déclarées les variantes.

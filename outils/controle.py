@@ -12,7 +12,7 @@ r['car_sortie'] = len(re.findall(H, dst))
 r['symboles_source'] = len(re.findall('[䷀-䷿☰-☷]', src))
 r['symboles_sortie'] = len(re.findall('[䷀-䷿☰-☷]', dst))
 shapes = collections.Counter()
-for kind, body in re.findall(r'^::: (\w+)\n(.*?)\n:::$', dst, re.S | re.M):
+for kind, body in re.findall(r'^::: (\w+)(?: #[\w-]+)?\n(.*?)\n:::$', dst, re.S | re.M):
     shapes[kind + ':' + ''.join(l[0] for l in body.split('\n'))] += 1
 # lignes hors segments qui ne sont ni titre, ni separateur, ni commentaire
 inside = False; stray = 0; bad_rows = 0

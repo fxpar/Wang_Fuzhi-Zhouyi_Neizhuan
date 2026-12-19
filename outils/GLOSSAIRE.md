@@ -38,13 +38,21 @@ Principes :
 | 咸 | **Influence** | Mutualité ; le caractère 鹹 (« salé ») était une erreur de conversion, remplacé partout par 咸 |
 | 損 / 益 | **Diminution** / **Accroissement** | Dommage (Wang Fuzhi : 損而非有傷, la diminution n'est pas une blessure) |
 | 既濟 / 未濟 | **Après l'accomplissement** / **Avant l'accomplissement** | Déjà accompli, Non encore accompli |
-| 乾 | **le Ciel** (Jullien : « le Ciel – la Terre » pour les deux premiers hexagrammes) | le Créateur |
-| 坤 | **la Terre** (Jullien, même couple ; appliqué le 19/12/2026) | le Réceptif (le mot reste possible comme adjectif : « docilité réceptive ») |
+| 乾 (hexagramme) | **l'Initiateur** (Jullien, *Figures de l'immanence*, ch. 2 : L'« Initiateur » et le « Réceptif » ; corrigé le 19/12/2026) | le Créateur, le Créatif ; « le Ciel » comme nom d'hexagramme |
+| 坤 (hexagramme) | **le Réceptif** (Jullien, même chapitre) | « la Terre » comme nom d'hexagramme |
+| 乾 / 坤 (trigrammes ☰ / ☷) et 天 / 地, 天地 | **Ciel** / **Terre** (Jullien : « le trigramme Qian ☰, figurant le Ciel » ; l'hexagramme Qian « renvoie au Ciel ») | |
 | 屯 | **l'Affrontement initial** (Jullien, n° 3 : « affrontement initial et difficile ») | Accumulation, Difficulté initiale, l'Éveil |
 | 蠱 | **l'Entretien** (prendre soin, remettre en ordre ; Wang Fuzhi : 蠱治也 ; Jullien n'en dit rien) | Dépravation, Pourriture, Corruption |
 | 无妄 / 無妄 | **Sans fausseté** (Jullien rend 誠無妄 par « sincérité une et sans fausseté ») | Inattendu, Sans erreur, Innocence |
 
-Ces noms ont été décidés le 19/12/2026. Dans les analyses de trigrammes, 乾 et 坤 restent « Ciel » et « Terre » ; en 3a, deux lignes nomment encore les trigrammes selon un autre système (« le Réceptif inférieur », « l'Adhérent »), laissées telles quelles ; 屯 ou 蠱 employés dans un autre sens (屯難 « difficultés », 屯其膏 « son onction est retenue ») se traduisent selon le contexte.
+Ces noms ont été décidés le 19/12/2026. Pour 乾 et 坤, une première décision du même jour donnait « le Ciel » et « la Terre » en croyant suivre Jullien : c'était confondre les pôles du cosmos (天地) et les trigrammes, que Jullien appelle Ciel et Terre, avec les hexagrammes, qu'il appelle l'« initiateur » et le « réceptif ». Corrigé occurrence par occurrence : hexagramme (figure à six traits, son nom, sa Voie, ses quatre vertus, ses traits, son jugement, blocs `jing`) → l'Initiateur / le Réceptif ; trigramme (☰ / ☷, trigramme intérieur ou extérieur, les huit trigrammes, le père, la mère et leurs six enfants) et 天地 → Ciel / Terre. En 3a, deux lignes nomment encore les trigrammes selon un autre système (« le Réceptif inférieur », « l'Adhérent ») : à signaler, car 坤 trigramme se dit « Terre » ; 屯 ou 蠱 employés dans un autre sens (屯難 « difficultés », 屯其膏 « son onction est retenue ») se traduisent selon le contexte.
+
+### Noms d'hexagrammes dans le *Zhouyi* (traduction indépendante, `zhouyi/markdown/`, décidé le 19/12/2026)
+
+- Le titre donne le pinyin et un nom traduit selon la glose de Zhu Xi (*Benyi*) : 乾 « le Vigoureux » (乾者健也), 坤 « le Docile » (坤者順也). La note de tête de `zy1.md` cite les autres noms en usage : « le Créateur / le Réceptif » (Wilhelm, Perrot), « l'Initiateur / le Réceptif » (Jullien, repris dans le *Neizhuan*).
+- Pour les autres hexagrammes, on garde le nom du tableau ci-dessus ou du *Neizhuan* quand il s'accorde avec la glose de Zhu Xi ; sinon, nom selon Zhu Xi et note sous le titre.
+- Noms selon Zhu Xi qui diffèrent du *Neizhuan* (gardés, décision du 19/12/2026 ; une note sous chaque titre le signale) : 屯 la Difficulté initiale (屯，難也 ; *Neizhuan* : l'Affrontement initial), 小畜 / 大畜 la Petite / la Grande Retenue (畜，止也 ; Accumulation), 泰 la Communication (泰，通也 ; la Paix), 蠱 le Délabrement (蠱，壞極而有事也 ; l'Entretien), 觀 Se donner à contempler (有以示人而為人所仰也 ; la Contemplation), 蹇 la Marche difficile (蹇，難也，足不能進 ; l'Obstruction), 革 le Changement (變革 ; le Renouvellement), 震 l'Ébranlement (震，動也 ; le Tonnerre), 巽 le Pénétrant (巽，入也 ; le Doux), 小過 l'Excès du petit (小者過也 ; le Petit Excès). La colonne « Ne plus écrire » du tableau ci-dessus vaut pour le *Neizhuan*, pas pour le *Zhouyi*.
+- Dans le corps du texte : ䷀ Qián et ䷁ Kūn par leur seul pinyin (avec le symbole) ; les autres hexagrammes avec leur nom traduit à la première mention dans l'hexagramme en cours, et de nouveau quand le nom n'est pas apparu depuis longtemps.
 
 ## 3. Vocabulaire des formules divinatoires (appliqué le 19/12/2026 avec la reprise des blocs `jing`)
 

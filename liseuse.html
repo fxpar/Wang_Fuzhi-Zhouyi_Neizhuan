@@ -95,6 +95,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
 .seg .l-zh { font-family: "Kaiti", "KaiTi", "STKaiti", "Noto Serif CJK TC", serif; font-size: 1.12em; color: var(--c-zh); }
 .seg .l-py { font-style: italic; color: var(--c-py); font-size: .92em; }
 .seg.jing .l-fr { font-weight: bold; }
+.seg { position: relative; }
+.seg .renvois { float: right; margin: -.2em -.3em 0 .6em; display: flex; gap: 4px; }
+.seg .renvois a { font: 600 11px/1.6 system-ui, sans-serif; color: var(--accent); border: 1px solid var(--line); border-radius: 9px; padding: 0 .55em; text-decoration: none; background: var(--card); }
+.seg .renvois a:hover { border-color: var(--accent); }
+.seg.cible, h2.cible, h3.cible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+#doc a.lien { color: var(--accent); }
 details.variante { border: 1px dashed var(--line); border-radius: 6px; margin: 1.5em 0; padding: 0 1em; background: var(--panel); }
 details.variante > summary { cursor: pointer; padding: .7em 0; color: var(--muted); font: italic .95em/1.4 system-ui, sans-serif; }
 details.variante > summary::before { content: "↳ "; }
@@ -217,9 +223,13 @@ body.mono .t-sy, body.mono .t-zh, body.mono .t-py, body.mono .t-fr { color: inhe
 <script>
 const MD_DIR = 'français/markdown/';      // Markdown homogène (voir outils/SYNTAXE.md)
 const CHAPTERS = ['00', '1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b', '5a', '5b', '6a', '6b',
-                  'w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w7', 'dx', 'b1', 'b2', 'b3', 'b4', 'bk'];
-const GROUPS = { '00': 'Neizhuan · 內傳', 'w1': 'Waizhuan · 外传', 'dx': 'Daxiang jie · 大象解', 'b1': 'Baishu · 稗疏' };   // intertitres de la liste
+                  'w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w7', 'dx', 'b1', 'b2', 'b3', 'b4', 'bk', 'zy1', 'zy2', 'zy3', 'zy4', 'zy5', 'zy6', 'zy7', 'zy8'];
+const GROUPS = { '00': 'Neizhuan · 內傳', 'w1': 'Waizhuan · 外传', 'dx': 'Daxiang jie · 大象解', 'b1': 'Baishu · 稗疏',
+                 'zy1': 'Zhouyi · 周易 (texte reçu, lecture de Zhu Xi)' };   // intertitres de la liste
+/* Zhouyi : traduction indépendante du texte reçu ; chaque fichier, et les chapitres du Neizhuan qui le commentent */
+const ZHOUYI = { 'zy1': ['1a'], 'zy2': ['1b'], 'zy3': ['2a'], 'zy4': ['2b'], 'zy5': ['3a'], 'zy6': ['3b'], 'zy7': ['4a'], 'zy8': ['4b'] };
 const chapPath = id => id === 'dx' ? 'daxiang/markdown/dx.md'
+  : id.startsWith('zy') ? `zhouyi/markdown/${id}.md`
   : id.startsWith('b') ? `baishu/markdown/${id}.md`
   : id.startsWith('w') ? `waizhuan/markdown/${id}.md` : `${MD_DIR}${id}.md`;
 const DEFAULT_CHAPTER = '1a';             // comme l'ancienne liseuse
@@ -236,7 +246,10 @@ const TITLES = {
   'dx': 'Daxiang jie : la Grande Image des 64 hexagrammes',
   'b1': 'Baishu 1 : Canon supérieur (avec la notice du Siku)', 'b2': 'Baishu 2 : Canon inférieur',
   'b3': 'Baishu 3 : Grand Commentaire', 'b4': 'Baishu 4 : Shuōguà, Záguà',
-  'bk': 'Kaoyi : examen des variantes'
+  'bk': 'Kaoyi : examen des variantes',
+  'zy1': 'Zhouyi : ䷀ Qián – ䷁ Kūn', 'zy2': 'Zhouyi : ䷂ Zhūn → ䷋ Pǐ',
+  'zy3': 'Zhouyi : ䷌ Tóng rén → ䷓ Guān', 'zy4': 'Zhouyi : ䷔ Shìkè → ䷝ Lí', 'zy5': 'Zhouyi : ䷞ Xián → ䷧ Xiè',
+  'zy6': 'Zhouyi : ䷨ Sǔn → ䷯ Jǐng', 'zy7': 'Zhouyi : ䷰ Gé → ䷷ Lǚ', 'zy8': 'Zhouyi : ䷸ Xùn → ䷿ Wèijì'
 };
 const DEFAULTS = { 'l-zh': true, 'l-py': true, 'l-fr': true, 'only-jing': false,
                    sy: true, zh: true, py: true, fr: true, mono: false,
@@ -258,8 +271,8 @@ function parse(md) {
   for (let i = 0; i < lines.length; i++) {
     const l = lines[i];
     let m;
-    if ((m = l.match(/^:::\s*(\w+)/))) {
-      const seg = { type: 'seg', kind: m[1], rows: [] };
+    if ((m = l.match(/^:::\s*(\w+)(?:\s+#([\w-]+))?/))) {
+      const seg = { type: 'seg', kind: m[1], id: m[2] || '', rows: [] };
       while (++i < lines.length && !/^:::\s*$/.test(lines[i])) {
         const r = lines[i].match(/^(zh|py|fr):\s?(.*)$/);
         if (r) seg.rows.push([r[1], r[2]]);
@@ -267,7 +280,7 @@ function parse(md) {
       out.push(seg);
     } else if ((m = l.match(/^\+\+\+\s*variante\s*(.*)$/))) out.push({ type: 'var-open', text: m[1] || 'Autre version' });
     else if (/^\+\+\+\s*$/.test(l)) out.push({ type: 'var-close' });
-    else if ((m = l.match(/^(#{1,6})\s+(.*)$/))) out.push({ type: 'h', level: m[1].length, text: m[2] });
+    else if ((m = l.match(/^(#{1,6})\s+(.*?)(?:\s+\{#([\w-]+)\})?\s*$/))) out.push({ type: 'h', level: m[1].length, text: m[2], id: m[3] || '' });
     else if (/^---+\s*$/.test(l)) out.push({ type: 'hr' });
     else if (/^>/.test(l)) out.push({ type: 'callout', text: l.replace(/^>\s?(\[![^\]]*\]\s*)?/, '') });
     else if (l.trim() && !/^<!--/.test(l)) out.push({ type: 'p', text: l });
@@ -288,6 +301,11 @@ function spans(f, keys) {
 const ORDER = ['sy', 'zh', 'py', 'fr'];
 function inline(text) {
   const parts = [];
+  text = text.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, label, url) => {   // [texte](lien), liens relatifs ou web seulement
+    if (!/^(https?:|\?|#|[\w.-]+\.html)/.test(url)) return label;
+    parts.push(` <a class="lien" href="${esc(url)}">${esc(label)}</a>`);
+    return '\u0000' + (parts.length - 1) + '\u0000';
+  });
   text = text.replace(/\{\{([^{}]*)\}\}|\{([^{}]*)\}/g, (m, term, ann) => {
     const f = fieldsOf(term ?? ann);
     let html;
@@ -303,16 +321,16 @@ function inline(text) {
     return '\u0000' + (parts.length - 1) + '\u0000';
   });
   text = esc(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
-  return text.replace(/\s*\u0000(\d+)\u0000/g, (m, n) => (m.startsWith(' ') || parts[n].startsWith(' ') ? '' : '') + parts[n])
+  return text.replace(/(\s*)\u0000(\d+)\u0000/g, (m, sp, n) => (sp && !parts[n].startsWith(' ') ? ' ' : '') + parts[n])   // garder l'espace avant un terme
              .replace(/ +(<span class="ann">)/g, ' $1').replace(/\( /g, '(');
 }
 
 function render() {
   const doc = document.getElementById('doc'), toc = document.getElementById('toc');
   let html = '', tocHtml = '', n = 0, inVar = false;
-  for (const b of blocks) {
+  blocks.forEach((b, i) => {
     if (b.type === 'h') {
-      const id = 'h' + (n++);
+      const id = b.id || 'h' + (n++);
       html += `<h${b.level} id="${id}">${inline(b.text)}</h${b.level}>`;
       if (b.level <= 3 && !inVar) tocHtml += `<a href="#${id}">${inline(b.text)}</a>`;
     } else if (b.type === 'var-open') { html += `<details class="variante"><summary>${inline(b.text)}</summary>`; inVar = true; }
@@ -321,18 +339,88 @@ function render() {
     else if (b.type === 'callout') html += `<p class="callout">${inline(b.text)}</p>`;
     else if (b.type === 'p') html += `<p>${inline(b.text)}</p>`;
     else if (b.type === 'seg') {
-      if (S['only-jing'] && b.kind !== 'jing') continue;
+      if (S['only-jing'] && b.kind !== 'jing') return;
       let rows = '';
       for (const [k, v] of b.rows) {
         if (!S['l-' + k]) continue;
         rows += `<p class="l-${k}">${k === 'fr' ? inline(v) : esc(v)}</p>`;
       }
-      if (rows) html += `<section class="seg ${b.kind}">${rows}</section>`;
+      if (rows) html += `<section class="seg ${b.kind}" id="${b.id || 'b' + i}" data-b="${i}">${rows}</section>`;
     }
-  }
+  });
   doc.innerHTML = html || '<p id="msg">Rien à afficher avec ces réglages.</p>';
   toc.innerHTML = tocHtml;
+  addRenvois();
 }
+
+/* ---------- renvois Neizhuan <-> Zhouyi, retrouvés par le texte chinois ---------- */
+const VAR = { '無': '无', '為': '爲', '於': '于', '強': '强', '脩': '修', '群': '羣', '説': '說', '兇': '凶', '鬥': '斗', '内': '內',
+              '躋': '隮', '嘗': '甞', '黃': '黄', '遁': '遯', '溼': '濕', '弒': '弑', '覆': '復', '风': '風', '繇': '由',
+              '剝': '剥', '床': '牀', '徵': '征', '兌': '兑', '渙': '涣', '機': '机', '戶': '户', '絕': '絶', '眾': '衆', '閒': '閑', '闢': '辟', '佑': '祐', '窺': '闚', '宮': '宫', '聰': '聦', '耽': '眈', '只': '祇', '後': '后', '諮': '咨', '藜': '蔾', '幹': '干', '億': '意', '已': '己', '訴': '愬', '即': '卽' };   // graphies : forme du Neizhuan → forme du texte reçu
+const hanOf = s => [...(s || '')].filter(c => /[\u4e00-\u9fff]/.test(c)).map(c => VAR[c] || c).join('')
+  .replace(/^(彖|象|文言)曰/, '');
+const segHan = b => hanOf((b.rows.find(r => r[0] === 'zh') || [])[1]);
+const fileIndex = {};               // id de chapitre -> [{ han, id }] des blocs jing
+async function indexOf(ch) {
+  if (!fileIndex[ch]) fileIndex[ch] = fetch(chapPath(ch)).then(r => r.ok ? r.text() : '').then(md =>
+    parse(md).map((b, i) => b.type === 'seg' && b.kind === 'jing' ? { han: segHan(b), id: b.id || 'b' + i } : null)
+             .filter(x => x && x.han.length >= 3)).catch(() => []);
+  return fileIndex[ch];
+}
+function common(a, b) {              // plus longue suite commune : [longueur, position de fin dans a]
+  let best = 0, end = 0, prev = new Array(b.length + 1).fill(0);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = new Array(b.length + 1).fill(0);
+    for (let j = 1; j <= b.length; j++) if (a[i - 1] === b[j - 1]) { cur[j] = prev[j - 1] + 1; if (cur[j] > best) { best = cur[j]; end = i; } }
+    prev = cur;
+  }
+  return [best, end];
+}
+function match(han, list) {          // le bloc qui contient ce chinois ; sinon celui qui en partage le plus,
+  if (han.length < 3) return null;   // et à score voisin le premier dans ce passage (句、反切、variantes n'empêchent pas le lien)
+  const m = list.find(x => x.han.includes(han));
+  if (m) return m;
+  const sc = list.map(x => { const [c, end] = common(han, x.han); return { x, c, start: end - c }; });
+  const max = Math.max(0, ...sc.map(s => s.c));
+  if (max < Math.min(8, Math.ceil(han.length * 0.6))) return null;
+  // candidats : les plus proches, et les morceaux contenus en entier (quand l'autre texte découpe plus fin)
+  return sc.filter(s => s.c >= max * 0.85 || (s.x.han.length >= 6 && s.c >= s.x.han.length * 0.8) || (s.start === 0 && s.c >= 8))
+           .sort((a, b) => a.start - b.start || b.c - a.c)[0].x;
+}
+let renvoisJob = 0;
+async function addRenvois() {
+  const job = ++renvoisJob, ch = current;
+  if (!ch) return;
+  const zy = ch.startsWith('zy');
+  const cibles = zy ? (ZHOUYI[ch] || []) : Object.keys(ZHOUYI).filter(z => ZHOUYI[z].includes(ch));
+  if (!cibles.length) return;
+  const lists = await Promise.all(cibles.map(indexOf));
+  if (job !== renvoisJob) return;
+  document.querySelectorAll('#doc section.seg.jing').forEach(sec => {
+    const han = segHan(blocks[sec.dataset.b]);
+    for (let k = 0; k < cibles.length; k++) {
+      const m = match(han, lists[k]);
+      if (!m) continue;
+      const a = document.createElement('a');
+      a.href = `?ch=${cibles[k]}#${m.id}`;
+      a.textContent = zy ? `內傳 ${cibles[k]} ↗` : '周易 ↗';
+      a.title = zy ? 'Ce passage commenté par Wang Fuzhi (Neizhuan)' : 'Ce passage dans le Zhouyi (texte reçu, lecture de Zhu Xi)';
+      let box = sec.querySelector('.renvois');
+      if (!box) { box = document.createElement('span'); box.className = 'renvois'; sec.prepend(box); }
+      box.appendChild(a);
+      break;
+    }
+  });
+}
+function goHash() {                   // aller au passage visé par l'adresse (#zy-1-4, #b120…)
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (!el) return;
+  document.querySelectorAll('.cible').forEach(e => e.classList.remove('cible'));
+  el.classList.add('cible');
+  el.scrollIntoView({ block: 'center' });
+}
+addEventListener('hashchange', goHash);
 
 function applyLook() {
   const c = document.body.classList;
@@ -360,6 +448,7 @@ async function loadChapter(id) {
     blocks = parse(await r.text());
     render();
     document.getElementById('main').scrollTop = 0;
+    goHash();
   } catch (e) {
     document.getElementById('doc').innerHTML =
       '<p id="msg">Impossible de lire ' + chapPath(id) + ' (' + esc(String(e.message || e)) +
@@ -381,7 +470,7 @@ CHAPTERS.forEach(c => {
   if (GROUPS[c]) { const g = document.createElement('p'); g.className = 'grp'; g.textContent = GROUPS[c]; chapsEl.appendChild(g); }
   const b = document.createElement('button');
   b.dataset.id = c; b.title = TITLES[c] || c;
-  b.innerHTML = `${c === 'dx' ? '象' : c === 'bk' ? '考异' : c.replace(/^w/, '外').replace(/^b/, '稗')}<small>${(TITLES[c] || '').match(/[䷀-䷿]/)?.[0] || '·'}</small>`;
+  b.innerHTML = `${c === 'dx' ? '象' : c === 'bk' ? '考异' : c.startsWith('zy') ? '周' + c.slice(2) : c.replace(/^w/, '外').replace(/^b/, '稗')}<small>${(TITLES[c] || '').match(/[䷀-䷿]/)?.[0] || '·'}</small>`;
   b.onclick = () => { selectChapter(c); if (innerWidth <= 800) setOpen(false); };
   chapsEl.appendChild(b);
 });
