@@ -39,6 +39,16 @@ Texte source en caractères simplifiés. Traduit par Claude (Anthropic) en 107 c
 
 Texte source en caractères simplifiés ; la préface, absente de la source, est reprise du *Chuanshan Yixue* 船山易学 (2010). Traduit par Claude (Anthropic) en 9 morceaux (décembre 2026), sans aucun refus. Deux caractères manquent dans toutes les éditions consultées et restent en blanc. Méthode et points à relire : `daxiang/` (`RELECTURE.md`).
 
+## Zhouyi baishu 周易稗疏 (« Notes éparses ») et Zhouyi kaoyi 周易考异
+
+* Baishu 1, Canon supérieur (précédé de la notice des éditeurs du *Siku quanshu*) → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=b1) · [texte (markdown)](./baishu/markdown/b1.md)
+* Baishu 2, Canon inférieur → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=b2) · [texte (markdown)](./baishu/markdown/b2.md)
+* Baishu 3, Grand Commentaire (系辞 Xìcí) → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=b3) · [texte (markdown)](./baishu/markdown/b3.md)
+* Baishu 4, 说卦 Shuōguà et 杂卦 Záguà → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=b4) · [texte (markdown)](./baishu/markdown/b4.md)
+* *Zhouyi kaoyi* 周易考异, examen des variantes → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=bk) · [texte (markdown)](./baishu/markdown/bk.md)
+
+Texte source : édition ponctuée en caractères simplifiés de [diancang.xyz](https://www.diancang.xyz/xuanxuewushu/15847/). Traduit par Claude (Anthropic) en 21 courts morceaux (décembre 2026), sans aucun refus ; caractères absents de la source restitués entre 〔 〕 d'après l'édition du *Siku quanshu* (Wikisource) ; 9 blancs, absents aussi du Siku, restent. Méthode et points à relire : `baishu/` (`RELECTURE.md`).
+
 
 # Police "hexagrammes.ttf"
 Cette police contient les caractères spéciaux qui n'apparaissent pas dans certaines liseuses: digrammes, trigrammes, hexagrammes.
