@@ -1,0 +1,53 @@
+# Glossaire commun de la traduction du *Zhouyi Neizhuan*
+
+Créé le 19/12/2026, à partir de la comparaison avec Jullien (`outils/rapports/jullien/`) et du comptage des rendus existants. Il fixe **un rendu par concept**, pour toute la traduction (`français/markdown`). Avant de traduire ou de corriger, consulter ce tableau.
+
+Principes :
+- **Le concept, pas le caractère.** Un caractère garde son sens courant quand il n'est pas employé comme concept (ex. 體 « corps » physique, 用 « utiliser », 通 « communiquer » au sens ordinaire). Le glossaire ne vaut que pour l'emploi conceptuel.
+- **Wang Fuzhi d'abord.** Quand il glose lui-même un terme, le rendu suit sa glose.
+- **Jullien n'est pas la norme.** On garde nos choix quand ils sont constants et justes (理 « principe », 幽/明 « obscur/clair », 氣 « souffle »).
+
+## 1. Concepts philosophiques (appliqués le 19/12/2026 aux blocs `comm` et `note`)
+
+| Chinois | Rendu fixé | Ne plus écrire | Remarques |
+|---|---|---|---|
+| 體 / 用 (couple) | **substance / fonction** | structure, corps, usage (pour ce couple) | 全體大用 « la substance entière et la grande fonction ». 定體 « substance déterminée ». Hors couple : 體 verbal = « incarner, faire sien » ; 體 = « corps » s'il s'agit du corps physique ; 用 verbal = « utiliser, employer ». |
+| 幾 | **germe** | amorce, mécanisme secret, ressort (subtil), tendance subtile, subtilités | 幾者變之微 : « le germe, c'est l'infime de la mutation ». Ne pas confondre avec 機 (déclic, ressort), qui garde son rendu. |
+| 神 | **esprit** (adj. **spirituel**) | le divin, divin | 神化 « transformation spirituelle » ; 陰陽不測之謂神 « l'insondable du yin et du yang, c'est l'esprit ». 鬼神 garde « esprits » (au pluriel). |
+| 誠 | **authenticité** (adj. **authentique**) | sincérité, intégrité (pour 誠) | Wang Fuzhi le définit par 實 / 充實 (plénitude réelle). Pour 孚, voir § 3. |
+| 變 / 化 | 變 **mutation** ; 化 **transformation** | 萬變 « dix mille transformations » | 萬變 « dix mille mutations » ; 變化 « mutations et transformations ». |
+| 通 (couplé à 變 : 變通, 變則通, 往來不窮謂之通) | **continuité** (verbe : **se continuer, se prolonger**) | pénétration, communication, passage (pour ce sens technique) | Wang Fuzhi : 陰陽自相通，爻之相承 (des traits de même nature qui se suivent), 夏通春. Ailleurs 通 garde « communiquer, communication » (亨通, 通天下之志 « pénétrer »). |
+| 感 | **influence** ; au sens subi (所感, 感於外) : **être touché, ce qui touche** | influencer (quand le sujet subit) | |
+| 靜 / 動 | **repos** / **mouvement** | calme, tranquillité (pour 靜 opposé à 動) | |
+| 器 | **ustensile** | instrument, récipient, équipage (pour 器 au sens de 形而下者謂之器) | 制器 « fabriquer des ustensiles ». |
+| 賾 | **complexité** (至賾 « extrême complexité ») | profusion, foisonnement | |
+| 亢 | **excès** (adj. **excessif** ; 亢 du dragon : **trop haut**) | arrogance, surexcité, exalté | Wang Fuzhi glose 自高而抑物 : se hausser trop haut. |
+| 勢 | **tendance** (理勢 « principe et tendance ») | puissance, force, situation (pour 勢) | 地勢 « configuration du terrain » reste. |
+| 儀 (兩儀) | **modèle** (兩儀 « les deux modèles ») | modes | |
+| 介 (憂悔吝者存乎介) | **limite ténue** | instant critique, interstice | |
+| 理 | **principe** (garder) | raison (sauf opposé à 欲 : « raison ») | |
+| 幽 / 明 | **obscur / clair** (garder) | | Jullien : latent / patent. |
+| 健 / 順 | **vigueur** (adj. **vigoureux**) / **docilité** (adj. **docile**) | force (pour 健) | |
+| 君子 / 小人 | **homme noble** / **homme de peu** | gentleman, noble (seul), homme vulgaire, petit homme, petites gens, vaurien | |
+| 情 | **sentiment(s)** ; au sens de disposition d'un trait : **disposition** | | |
+
+## 2. Noms d'hexagrammes (appliqués le 19/12/2026 hors blocs `jing`)
+
+| Chinois | Rendu fixé | Ne plus écrire |
+|---|---|---|
+| 咸 | **Influence** | Mutualité ; le caractère 鹹 (« salé ») était une erreur de conversion, remplacé partout par 咸 |
+| 損 / 益 | **Diminution** / **Accroissement** | Dommage (Wang Fuzhi : 損而非有傷, la diminution n'est pas une blessure) |
+| 既濟 / 未濟 | **Après l'accomplissement** / **Avant l'accomplissement** | Déjà accompli, Non encore accompli |
+
+## 3. Vocabulaire des formules divinatoires (décision proposée, appliquée avec la reprise des blocs `jing`)
+
+Ces mots vivent surtout dans le texte canonique (blocs `jing`) et dans les citations qu'en fait le commentaire. Les harmoniser sans toucher aux `jing` créerait des décalages entre le texte et sa citation : on les traitera en même temps que la question des `jing`.
+
+| Chinois | Rendu proposé | Rendus actuels |
+|---|---|---|
+| 吉 / 凶 | **faste / néfaste** (元吉 « faste dès l'origine ») | propice, auspice, bon augure, présage |
+| 亨 | **succès** | prospérité, pénétrant, réussite |
+| 利 | **favorable** (利/害 : « profitable / nuisible ») | |
+| 貞 | **fermeté** | persévérance, constance, intégrité |
+| 孚 | **confiance** (有孚 « il y a confiance ») | sincérité |
+| 悔 / 吝 / 咎 / 厲 | **regret / mesquinerie / faute / danger** | 吝 : humiliation, honte, avarice, regret |

@@ -66,6 +66,8 @@ Principe à trancher : **traduire le `jing` selon la lecture de Wang Fuzhi**, pu
 
 ## 3. Terminologie : un glossaire commun manque
 
+> **Fait le 19/12/2026** : le glossaire `outils/GLOSSAIRE.md` est créé, et ses § 1 (concepts) et § 2 (noms d'hexagrammes) sont appliqués à tous les fichiers, au cas par cas, dans les blocs `comm` et `note` (environ 1 200 lignes). Le détail des changements, les cas douteux et les erreurs repérées au passage sont dans `outils/rapports/glossaire/`. Le vocabulaire divinatoire (§ 3 : 吉, 貞, 亨, 孚, 吝…) et les blocs `jing` attendent la décision sur les `jing`. D'ici là, des citations du canon dans le commentaire ne correspondent plus mot pour mot au bloc `jing` cité.
+
 | Chinois | Jullien | Chez nous (selon les fichiers) | Avis des agents |
 |---|---|---|---|
 | 體 / 用 | être constitutif / fonctionnement | structure/usage (5a, 6a), corps/fonction (1a), substance/fonction (3b), substance/usage (6a) | choisir un couple et s'y tenir |
@@ -84,6 +86,17 @@ Principe à trancher : **traduire le `jing` selon la lecture de Wang Fuzhi**, pu
 Choix à garder face à Jullien : 尊/卑 « vénérable/humble », la lecture nominale de 大始, 幾 « germe », 幽/明, 理.
 
 ## 4. Lacunes et défauts de nos fichiers (trouvés en passant)
+
+> **Fait le 19/12/2026** :
+> - noms propres corrigés : Baili Xi, greniers de Tang, Wang Huan, Zhou Yi, le clan Wu ; aussi « souverain » et « enseignement moral » en 3b ;
+> - 27 blocs de dialogue avec l'IA supprimés (2a, 3b, 4a, 4b) ; les marqueurs de provenance (« Traduction par Gemini », « Reprise Deepseek », « CENSURÉ ») sont gardés ;
+> - le « et » du chinois de 1a remplacé par 而 ;
+> - 鹹 remplacé par 咸 partout (79 fois).
+>
+> Restent à faire :
+> - les phrases manquantes de 1b ;
+> - la version Qwen de 00 ;
+> - les traductions en double (漸 en 4a, Jing en 3b).
 
 - **Phrases manquantes** :
   - 1b : Tai, 2e trait, 故雖外之…交泰之盛 ;
