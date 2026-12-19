@@ -93,10 +93,15 @@ Choix à garder face à Jullien : 尊/卑 « vénérable/humble », la lecture n
 > - le « et » du chinois de 1a remplacé par 而 ;
 > - 鹹 remplacé par 咸 partout (79 fois).
 >
-> Restent à faire :
-> - les phrases manquantes de 1b ;
-> - la version Qwen de 00 ;
-> - les traductions en double (漸 en 4a, Jing en 3b).
+> **Fait ensuite, le même jour** :
+> - la version Qwen de 00 est supprimée ;
+> - les trois phrases manquantes de 1b sont traduites et insérées ;
+> - les passages traduits plusieurs fois après des blocages d'IA sont réduits à une seule version complète, au format homogène, avec le chinois :
+>   - 漸 en 4a (3 versions) ;
+>   - Guai en 3b (doublon, et passage sur les barbares jusque-là seulement résumé) ;
+>   - Jing en 3b (refus de DeepSeek, puis deux passes de Gemini).
+>
+> Ce qu'aucune version ne traduisait a été traduit par Claude. Le détail est dans `outils/rapports/versions/`.
 
 - **Phrases manquantes** :
   - 1b : Tai, 2e trait, 故雖外之…交泰之盛 ;
