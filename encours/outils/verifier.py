@@ -16,6 +16,8 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 ENCOURS = os.path.dirname(ICI)
 BLANC = re.compile(r"\s+")
 RESTITUE = re.compile(r"〔[^〔〕]*〕")
+# Fautes de la source corrigées d'après l'édition gravée (texte sans blancs : avant -> après)
+CORRECTIONS = {"5a-09": [("處享用衝", "處用衝")]}
 
 
 def verifier(ident):
@@ -31,6 +33,8 @@ def verifier(ident):
         elif l.startswith("#"):
             zh += re.findall(r"\{\{(?:sy:[^|}]*\| )?zh:([^|}]*)", l)
     a = BLANC.sub("", src)
+    for x, y in CORRECTIONS.get(ident, []):
+        a = a.replace(x, y)
     b = BLANC.sub("", RESTITUE.sub("", "".join(zh)))
     r = {}
     r["chinois_identique"] = a == b

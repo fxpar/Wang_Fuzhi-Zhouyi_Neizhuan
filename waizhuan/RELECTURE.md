@@ -4,10 +4,13 @@ Les 107 morceaux passent `outils/verifier.py` : chinois identique à la source, 
 
 ## En bref
 
-- **Caractères manquants** (restitution du 2026-12-19, même convention que le Neizhuan) :
-  - **21 restitués entre 〔 〕**, d'après une allusion classique ou une expression figée : 〔絪〕缊 ×7 (2-07, 3-11, 6-06 ×5), 袺〔襭〕 ×2 (1-02, 6-08, *Shījīng*), 〔楎〕椸 (1-12, *Lǐjì*), 培〔塿〕 (2-03), 〔鈇〕锧 / 〔鈇〕钺 (2-10, 3-08), 〔苹〕藻 (3-11), 群〔鷃〕 (4-04, *Zhuāngzǐ*), 见〔晛〕消 (4-14, *Shījīng*), 洴澼〔絖〕 (4-17, *Zhuāngzǐ*), 炙〔輠〕 (5-15), 共、〔驩〕 (6-05, Huāndōu), 〔櫽〕括 (7-02), 〔苹〕末 (7-05, *Fēng fù*).
-  - **44 laissés en 〔□〕**, dont 9 figures perdues en 5-12. Pistes non retenues, faute de certitude : 守雌处〔浊〕 (1-06, d'après « 徐清 »), 居〔柔〕处后 (1-02), 〔孑〕然 (2-05), 物或〔朗〕之 (2-16), 戈〔鋋〕 (3-06, 3-08), 〔虩虩〕 (4-10, 6-06 : le *Zhèn*, mais une seule espace dans la source), 黮〔暗〕 (4-04).
-  - **2 faux manques** : en 5-11 et 5-15, l'espace suit une indication de prononciation (侧皆切, 直略切) et clôt une note de l'auteur ; notes corrigées.
+- **Caractères manquants : tous lus sur l'édition gravée** (2026-12-19). Source : *Chuanshan yishu* 船山遺書, gravure sur bois de l'ère Tongzhi, scans de l'Université de Pékin sur archive.org ([02072181.cn](https://archive.org/details/02072181.cn) à [02072186.cn](https://archive.org/details/02072186.cn) ; le PDF moderne 船山易学 a les mêmes blancs, sauf une quinzaine). Lecture par des agents Claude, page par page.
+  - **55 caractères restitués entre 〔 〕**. Les 21 restitutions conjecturales précédentes sont confirmées, sauf deux corrigées : 袺〔襘〕 et non 袺襭 (1-02, 6-08), 〔檃〕括 et non 櫽括 (7-02, variante gravée).
+  - **Lectures probables** (glyphe abîmé ou rare) : 〔热〕 (3-12), 云〔馺〕 (3-14), 黮〔𪒶〕 (4-04), 往〔遰〕 (4-05), 〔涧〕 (7-03, gravé 磵). Le mot 〔錞〕 (1-02, 1-06, 3-08, 3-11, et Neizhuan 5a-09) est sûr comme glyphe, mais son sens (« état fruste » ?) reste à établir ; 〔鱎〕 (2-15) aussi.
+  - **10 〔□〕 restants** : figures gravées du chapitre 9 (5-12 : demi-cercles, carrés et cercles inscrits, traits ━ ┃, cinq cercles en croix), décrites dans la traduction.
+  - **2 faux manques** de plus (2-12, 4-12 : fin d'une note de l'auteur), retirés.
+  - **Différences entre la gravure et la source**, signalées sans corriger le chinois : 物或瞯之 deux fois (2-16, la source a 朗 la seconde fois), 贪功 pour 贪利 (4-06), 迫启 pour 迫起 (2-15), 輠炙 pour 炙輠 (5-15), 醲赏 (6-04, l'édition moderne a 浓), 熺 (5-08, lecture de l'édition moderne, confirmée sur le glyphe).
+  - **Blancs de la gravure elle-même** (censure Qing, ailleurs que dans nos manques) : volume 1, p. 16 et 19 du fascicule 1 (不喪於□□盜賊, 臣干君□□), volume 2, p. 79 (孤零弱仆□□盜賊, la source moderne a 夷狄) ; quelques caractères encadrés (tabous : 寧, 歷).
 - **Espaces qui ne sont pas des manques** : fins de notes de l'auteur intercalées dans le texte (3-10, 4-16, 5-01, 6-06, 7-03, 7-09) ; rendues comme notes de l'auteur.
 - **Figures et tableaux perdus** : 5-12 (ch. 9, figures géométriques), 7-08 à 7-10 (tableaux du *Xugua*).
 - **Citation inversée** : 阖户之谓乾，辟户之谓坤 (5-14, 7-03), à l'inverse du Grand Commentaire.

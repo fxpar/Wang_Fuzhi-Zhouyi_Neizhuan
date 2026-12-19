@@ -19,7 +19,7 @@ En éternelle reconnaissance à François Jullien pour ses Figures de l'Immanenc
 * 06a Grand Commentaire, section inférieure → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=6a) · [texte (markdown)](./français/markdown/6a.md)
 * 06b 說卦 Shuōguà, 序卦 Xùguà, 雜卦 Záguà → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=6b) · [texte (markdown)](./français/markdown/6b.md)
 
-04b à 06b : autre méthode, traduits par Claude (Anthropic) en courts morceaux (décembre 2026) ; caractères absents de la source restitués entre 〔 〕 (voir `encours/`).
+04b à 06b : autre méthode, traduits par Claude (Anthropic) en courts morceaux (décembre 2026) ; caractères absents de la source restitués entre 〔 〕 et vérifiés sur l'édition gravée ([02072170.cn](https://archive.org/details/02072170.cn) à [02072180.cn](https://archive.org/details/02072180.cn) sur archive.org) (voir `encours/`).
 
 ## Zhouyi Waizhuan 周易外传 (« Transmission externe »)
 
@@ -31,7 +31,7 @@ En éternelle reconnaissance à François Jullien pour ses Figures de l'Immanenc
 * Waizhuan 6, Grand Commentaire, section inférieure → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w6) · [texte (markdown)](./waizhuan/markdown/w6.md)
 * Waizhuan 7, 说卦 Shuōguà, 序卦 Xùguà, 杂卦 Záguà → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w7) · [texte (markdown)](./waizhuan/markdown/w7.md)
 
-Texte source en caractères simplifiés. Traduit par Claude (Anthropic) en 107 courts morceaux (décembre 2026), sans aucun refus ; caractères absents de la source restitués entre 〔 〕, manques non restitués notés 〔□〕. Méthode, découpage et points à relire : `waizhuan/` (`RELECTURE.md`).
+Texte source en caractères simplifiés. Traduit par Claude (Anthropic) en 107 courts morceaux (décembre 2026), sans aucun refus ; caractères absents de la source restitués entre 〔 〕, d'après l'édition gravée du *Chuanshan yishu* (scans de l'Université de Pékin sur archive.org : [02072181.cn](https://archive.org/details/02072181.cn) à [02072186.cn](https://archive.org/details/02072186.cn)) ; 〔□〕 : figure gravée. Méthode, découpage et points à relire : `waizhuan/` (`RELECTURE.md`).
 
 
 # Police "hexagrammes.ttf"

@@ -41,3 +41,13 @@ Reste à voir : 帝 « le Souverain », 神 « le spirituel » (6b-06, 6b-07) ; 
 - Fins de fascicule : partout `---` puis un bloc `jing` « Fin du volume X, première / seconde partie, de la *Transmission interne du Zhouyi* » (4b-09 ajoute la note finale comme 4a.md).
 - 4b suit 4a.md : `---` puis `### {{sy:… | zh:… | py:…}} {{zh:巽上巽下 | py:…}} / Nom français`, note des trigrammes, puis 彖, 象 et traits séparés par `---`.
 - Marques 句 (pause de lecture) gardées dans le chinois (6a-09, 6a-13, 6b-10).
+
+## Vérification sur l'édition gravée (2026-12-19)
+
+Les restitutions des volumes 4b à 6b ont été vérifiées sur la gravure du *Chuanshan yishu* (scans de l'Université de Pékin sur archive.org : [02072177.cn](https://archive.org/details/02072177.cn) pour 4b, [02072178.cn](https://archive.org/details/02072178.cn) pour 5a-5b, [02072179.cn](https://archive.org/details/02072179.cn) pour 6a-6b).
+
+- **Confirmées** : toutes les restitutions (絪 ×20 environ, 繻, 禴, 庭, 隤, 纁, 餗, 悔). Pour 悔 dans 貞悔, la gravure écrit la forme ancienne 每+卜 ; la traduction garde 悔.
+- **Les 4 〔□〕 sont comblés** : 德不〔斁〕 (5a-02, probable), 處〔錞〕用衝 (5a-09 : la source avait coupé 錞 en un blanc + 享 ; correction déclarée dans `outils/verifier.py`), 周〔顗〕 (5b-02), 無時可〔戮〕 (6b-07, sens à relire).
+- **Corrigé** : 〔虩虩〕 et non 〔虩〕 (5b-05).
+- **Non vérifiables** : 絪, 馵, 輮 ×2, 蓏 en 6b (fin du chapitre 11 du *Shuōguà*) : les demi-feuilles 14b à 16a manquent dans le scan.
+- **Différences de texte signalées** : la gravure a 隤與穨同 (la source : 頹), 交相入 (6a ; la source : 交相人, sans doute fautif), 何嘗以處錞用沖 (沖 pour 衝), 上元法天 (元 pour 玄, tabou Kangxi).
