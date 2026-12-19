@@ -21,6 +21,18 @@ En éternelle reconnaissance à François Jullien pour ses Figures de l'Immanenc
 
 04b à 06b : autre méthode, traduits par Claude (Anthropic) en courts morceaux (décembre 2026) ; caractères absents de la source restitués entre 〔 〕 (voir `encours/`).
 
+## Zhouyi Waizhuan 周易外传 (« Transmission externe »)
+
+* Waizhuan 1, de ䷀ 乾 Qián à ䷋ 否 Pǐ → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w1) · [texte (markdown)](./waizhuan/markdown/w1.md)
+* Waizhuan 2, de ䷌ 同人 Tóng rén à ䷝ 离 Lí → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w2) · [texte (markdown)](./waizhuan/markdown/w2.md)
+* Waizhuan 3, de ䷞ 咸 Xián à ䷯ 井 Jǐng → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w3) · [texte (markdown)](./waizhuan/markdown/w3.md)
+* Waizhuan 4, de ䷰ 革 Gé à ䷿ 未济 Wèijì → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w4) · [texte (markdown)](./waizhuan/markdown/w4.md)
+* Waizhuan 5, Grand Commentaire (系辞 Xìcí), section supérieure → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w5) · [texte (markdown)](./waizhuan/markdown/w5.md)
+* Waizhuan 6, Grand Commentaire, section inférieure → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w6) · [texte (markdown)](./waizhuan/markdown/w6.md)
+* Waizhuan 7, 说卦 Shuōguà, 序卦 Xùguà, 杂卦 Záguà → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=w7) · [texte (markdown)](./waizhuan/markdown/w7.md)
+
+Texte source en caractères simplifiés. Traduit par Claude (Anthropic) en 107 courts morceaux (décembre 2026), sans aucun refus ; caractères absents de la source restitués entre 〔 〕, manques non restitués notés 〔□〕. Méthode, découpage et points à relire : `waizhuan/` (`RELECTURE.md`).
+
 
 # Police "hexagrammes.ttf"
 Cette police contient les caractères spéciaux qui n'apparaissent pas dans certaines liseuses: digrammes, trigrammes, hexagrammes.
