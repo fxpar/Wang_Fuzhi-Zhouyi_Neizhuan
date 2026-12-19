@@ -38,6 +38,13 @@ Principes :
 | 咸 | **Influence** | Mutualité ; le caractère 鹹 (« salé ») était une erreur de conversion, remplacé partout par 咸 |
 | 損 / 益 | **Diminution** / **Accroissement** | Dommage (Wang Fuzhi : 損而非有傷, la diminution n'est pas une blessure) |
 | 既濟 / 未濟 | **Après l'accomplissement** / **Avant l'accomplissement** | Déjà accompli, Non encore accompli |
+| 乾 | **le Ciel** (Jullien : « le Ciel – la Terre » pour les deux premiers hexagrammes) | le Créateur |
+| 坤 | **la Terre** (Jullien, même couple ; appliqué le 19/12/2026) | le Réceptif (le mot reste possible comme adjectif : « docilité réceptive ») |
+| 屯 | **l'Affrontement initial** (Jullien, n° 3 : « affrontement initial et difficile ») | Accumulation, Difficulté initiale, l'Éveil |
+| 蠱 | **l'Entretien** (prendre soin, remettre en ordre ; Wang Fuzhi : 蠱治也 ; Jullien n'en dit rien) | Dépravation, Pourriture, Corruption |
+| 无妄 / 無妄 | **Sans fausseté** (Jullien rend 誠無妄 par « sincérité une et sans fausseté ») | Inattendu, Sans erreur, Innocence |
+
+Ces noms ont été décidés le 19/12/2026. Dans les analyses de trigrammes, 乾 et 坤 restent « Ciel » et « Terre » ; en 3a, deux lignes nomment encore les trigrammes selon un autre système (« le Réceptif inférieur », « l'Adhérent »), laissées telles quelles ; 屯 ou 蠱 employés dans un autre sens (屯難 « difficultés », 屯其膏 « son onction est retenue ») se traduisent selon le contexte.
 
 ## 3. Vocabulaire des formules divinatoires (appliqué le 19/12/2026 avec la reprise des blocs `jing`)
 

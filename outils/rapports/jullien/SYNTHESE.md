@@ -133,3 +133,21 @@ Choix à garder face à Jullien : 尊/卑 « vénérable/humble », la lecture n
 2. Décider du principe pour les `jing` (§ 2), puis reprendre les cas listés.
 3. Établir un glossaire de référence (§ 3, en commençant par 通, 體/用, 幾, 神, 誠, 貞) et harmoniser avec `outils/homogeniser.py` ou un script de contrôle.
 4. Nettoyer les fichiers (§ 4) : restes de dialogue, version Qwen, phrases manquantes de 1b, coquilles.
+
+## Suivi (19/12/2026)
+
+- **§ 2, blocs `jing`** : retraduits selon la lecture de Wang Fuzhi dans les 12 chapitres (commit f54de59). L'ancienne version, proche de la lecture courante, est gardée dans `zhouyi/lecture-courante/`. Les 281 écarts de lecture sont relevés dans `zhouyi/ecarts-lecture-wang-fuzhi.tsv`. Les bilans par chapitre sont dans `outils/rapports/jing/`.
+- **§ 3, glossaire** : appliqué partout, § 3 (formules divinatoires) compris.
+- **Noms d'hexagrammes décidés d'après Jullien** (`outils/GLOSSAIRE.md`, § 2) :
+  - 乾 le Ciel, 坤 la Terre (le couple « le Ciel – la Terre ») ;
+  - 屯 l'Affrontement initial (n° 3) ;
+  - 无妄 Sans fausseté (Jullien rend 誠無妄 « sincérité une et sans fausseté ») ;
+  - 蠱 l'Entretien : Jullien n'en dit rien, le nom suit la glose de Wang Fuzhi, 蠱治也.
+- **Permutation 困/井 (6a, Grand Commentaire B, ch. 7)** : Jullien n'en dit rien. La traduction suit Wang Fuzhi (困 « terrain », 井 « discernement de la vertu »), avec une parenthèse qui signale l'ordre du texte reçu.
+- **Défauts repérés lors des passes précédentes** : corrigés fichier par fichier, une ligne par correction, dans la section « Corrections du 19/12/2026 » de chaque `outils/rapports/jing/*.md`. Les points principaux :
+  - 3a : zones « CENSURE » (fin de 家人, 解) retraduites sur le chinois ; 17 notes de prononciation restituées ;
+  - 4a : 《象》 de 豐 et 旅 en blocs `jing`, doublon de 歸妹 retiré ;
+  - 3b : pinyin conformes aux lectures de Wang Fuzhi, environ 150 annotations réalignées ;
+  - 2a, 2b, 3a : blocs mal typés rectifiés ;
+  - 1b : Tuan de 師, 從 au lieu de 眾.
+- **Lacunes** : passages de l'original sans ligne `zh:` en 1a, 2a, 2b et 4a. Il s'agit surtout des commentaires de 歸妹, 豐 et 旅, qui n'existaient qu'en notes sans chinois. Détail dans la section « Lacunes comblées » des mêmes rapports.
