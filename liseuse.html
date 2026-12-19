@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zhouyi Neizhuan et Waizhuan · Liseuse</title>
+<title>Zhouyi Neizhuan, Waizhuan et Daxiang jie · Liseuse</title>
 <style>
 @font-face { font-family: "Hexagrammes"; src: url("hexagrammes.ttf"); }
 :root {
@@ -217,9 +217,10 @@ body.mono .t-sy, body.mono .t-zh, body.mono .t-py, body.mono .t-fr { color: inhe
 <script>
 const MD_DIR = 'français/markdown/';      // Markdown homogène (voir outils/SYNTAXE.md)
 const CHAPTERS = ['00', '1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b', '5a', '5b', '6a', '6b',
-                  'w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w7'];
-const GROUPS = { '00': 'Neizhuan · 內傳', 'w1': 'Waizhuan · 外传' };   // intertitres de la liste
-const chapPath = id => id.startsWith('w') ? `waizhuan/markdown/${id}.md` : `${MD_DIR}${id}.md`;
+                  'w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w7', 'dx'];
+const GROUPS = { '00': 'Neizhuan · 內傳', 'w1': 'Waizhuan · 外传', 'dx': 'Daxiang jie · 大象解' };   // intertitres de la liste
+const chapPath = id => id === 'dx' ? 'daxiang/markdown/dx.md'
+  : id.startsWith('w') ? `waizhuan/markdown/${id}.md` : `${MD_DIR}${id}.md`;
 const DEFAULT_CHAPTER = '1a';             // comme l'ancienne liseuse
 const TITLES = {
   '00': 'Principes méthodologiques', '1a': '䷀ Qián – ䷁ Kūn', '1b': '䷂ Zhūn → ䷋ Pǐ',
@@ -230,7 +231,8 @@ const TITLES = {
   'w1': 'Waizhuan 1 : ䷀ Qián → ䷋ Pǐ', 'w2': 'Waizhuan 2 : ䷌ Tóng rén → ䷝ Lí',
   'w3': 'Waizhuan 3 : ䷞ Xián → ䷯ Jǐng', 'w4': 'Waizhuan 4 : ䷰ Gé → ䷿ Wèijì',
   'w5': 'Waizhuan 5 : Xìcí, section supérieure', 'w6': 'Waizhuan 6 : Xìcí, section inférieure',
-  'w7': 'Waizhuan 7 : Shuōguà, Xùguà, Záguà'
+  'w7': 'Waizhuan 7 : Shuōguà, Xùguà, Záguà',
+  'dx': 'Daxiang jie : la Grande Image des 64 hexagrammes'
 };
 const DEFAULTS = { 'l-zh': true, 'l-py': true, 'l-fr': true, 'only-jing': false,
                    sy: true, zh: true, py: true, fr: true, mono: false,
@@ -375,7 +377,7 @@ CHAPTERS.forEach(c => {
   if (GROUPS[c]) { const g = document.createElement('p'); g.className = 'grp'; g.textContent = GROUPS[c]; chapsEl.appendChild(g); }
   const b = document.createElement('button');
   b.dataset.id = c; b.title = TITLES[c] || c;
-  b.innerHTML = `${c.replace(/^w/, '外')}<small>${(TITLES[c] || '').match(/[䷀-䷿]/)?.[0] || '·'}</small>`;
+  b.innerHTML = `${c === 'dx' ? '象' : c.replace(/^w/, '外')}<small>${(TITLES[c] || '').match(/[䷀-䷿]/)?.[0] || '·'}</small>`;
   b.onclick = () => { selectChapter(c); if (innerWidth <= 800) setOpen(false); };
   chapsEl.appendChild(b);
 });

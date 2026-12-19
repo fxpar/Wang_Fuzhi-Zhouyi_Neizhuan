@@ -33,6 +33,12 @@ En éternelle reconnaissance à François Jullien pour ses Figures de l'Immanenc
 
 Texte source en caractères simplifiés. Traduit par Claude (Anthropic) en 107 courts morceaux (décembre 2026), sans aucun refus ; caractères absents de la source restitués entre 〔 〕, d'après l'édition gravée du *Chuanshan yishu* (scans de l'Université de Pékin sur archive.org : [02072181.cn](https://archive.org/details/02072181.cn) à [02072186.cn](https://archive.org/details/02072186.cn)) ; 〔□〕 : figure gravée. Méthode, découpage et points à relire : `waizhuan/` (`RELECTURE.md`).
 
+## Zhouyi Daxiang jie 周易大象解 (« Explication de la Grande Image »)
+
+* Préface et les 64 hexagrammes, de ䷀ 乾 Qián à ䷿ 未济 Wèijì → [👉liseuse](https://fxpar.github.io/Wang_Fuzhi-Zhouyi_Neizhuan/liseuse.html?ch=dx) · [texte (markdown)](./daxiang/markdown/dx.md)
+
+Texte source en caractères simplifiés ; la préface, absente de la source, est reprise du *Chuanshan Yixue* 船山易学 (2010). Traduit par Claude (Anthropic) en 9 morceaux (décembre 2026), sans aucun refus. Deux caractères manquent dans toutes les éditions consultées et restent en blanc. Méthode et points à relire : `daxiang/` (`RELECTURE.md`).
+
 
 # Police "hexagrammes.ttf"
 Cette police contient les caractères spéciaux qui n'apparaissent pas dans certaines liseuses: digrammes, trigrammes, hexagrammes.
