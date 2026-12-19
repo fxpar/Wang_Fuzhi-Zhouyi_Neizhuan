@@ -31,7 +31,7 @@ Principes :
 | 君子 / 小人 | **homme noble** / **homme de peu** | gentleman, noble (seul), homme vulgaire, petit homme, petites gens, vaurien | |
 | 情 | **sentiment(s)** ; au sens de disposition d'un trait : **disposition** | | |
 
-## 2. Noms d'hexagrammes (appliqués le 19/12/2026 hors blocs `jing`)
+## 2. Noms d'hexagrammes (appliqués le 19/12/2026, blocs `jing` compris)
 
 | Chinois | Rendu fixé | Ne plus écrire |
 |---|---|---|
@@ -39,9 +39,9 @@ Principes :
 | 損 / 益 | **Diminution** / **Accroissement** | Dommage (Wang Fuzhi : 損而非有傷, la diminution n'est pas une blessure) |
 | 既濟 / 未濟 | **Après l'accomplissement** / **Avant l'accomplissement** | Déjà accompli, Non encore accompli |
 
-## 3. Vocabulaire des formules divinatoires (décision proposée, appliquée avec la reprise des blocs `jing`)
+## 3. Vocabulaire des formules divinatoires (appliqué le 19/12/2026 avec la reprise des blocs `jing`)
 
-Ces mots vivent surtout dans le texte canonique (blocs `jing`) et dans les citations qu'en fait le commentaire. Les harmoniser sans toucher aux `jing` créerait des décalages entre le texte et sa citation : on les traitera en même temps que la question des `jing`.
+Appliqué partout, blocs `jing` compris, en même temps que leur reprise selon la lecture de Wang Fuzhi. Quand Wang Fuzhi glose un de ces mots autrement dans un passage précis, sa glose l'emporte : 貞 lu 正 « droiture » (Bo, Yi, Dui, Huan, Jie, Xiaoguo, Jiji, Weiji…) ou 常 « constant » (Yu 六五), 厲 « sévérité » (Shike, Fu, Yi). Détail : `outils/rapports/jing/`.
 
 | Chinois | Rendu proposé | Rendus actuels |
 |---|---|---|
